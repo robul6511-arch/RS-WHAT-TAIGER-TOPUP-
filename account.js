@@ -1,5 +1,5 @@
 // =======================================================
-// WEBSITE NAME (NICKNAME)
+// RS WHAT TAIGER TOPUP 
 // =======================================================
 var website_name = "RS WHAT TAIGER TOPUP;
 
@@ -9,7 +9,7 @@ var website_name = "RS WHAT TAIGER TOPUP;
 var telegram_channel_link = "telegram channel link";
 
 // =======================================================
-// TELEGRAM GROUP LINK
+// TELEGRAM GROUP LINKhttps://t.me/rswhitetiger
 // =======================================================
 var telegram_group_link = "telegram group link";
 
