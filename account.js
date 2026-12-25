@@ -39,5 +39,4 @@ const firebaseConfig = {
   appId: "1:387595483610:web:d45d40beedbd3e997b28e3"
 };
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);import { getAuth, signInWithPopup, GoogleAuthProvider } from "firebase/auth";signInWithPopup(auth, new GoogleAuthProvider())
+/
